@@ -1,5 +1,5 @@
 {
-  "updated": "nov 25, 2026",
+  "updated": "nov 30, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -341,7 +341,48 @@
           "url": "https://marginalrevolution.com/marginalrevolution/2026/11/how-did-the-united-states-become-a-lawyerly-society.html"
         }
       ]
+    },
+    {
+      "date": "nov 26",
+      "items": [
+        {
+          "title": "cong, liao, prasad & zhang, \"five facts about stablecoins\" (nber w36038, via marginal revolution)",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/11/five-facts-about-stablecoins.html"
+        }
+      ]
+    },
+    {
+      "date": "nov 27",
+      "items": [
+        {
+          "title": "tabarrok, \"india is on the move\" (marginal revolution)",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html"
+        }
+      ]
+    },
+    {
+      "date": "nov 28",
+      "items": [
+        {
+          "title": "shaked koplewitz, \"lee kuan yew's memoirs\" (acx book review contest 2026, 2nd place)",
+          "url": "https://www.astralcodexten.com/p/your-book-review-lee-kuan-yews-memoirs"
+        }
+      ]
+    },
+    {
+      "date": "nov 29",
+      "items": [
+        {
+          "title": "cowen, \"can america grow its way out of debt?\" (marginal revolution)",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html"
+        }
+      ]
     }
   ],
-  "saved": []
+  "saved": [
+    {
+      "title": "dario amodei, \"we must pace the frontier, part 2\" (x post and essay, nov 30 2026)",
+      "url": "https://x.com/darioamodei/status/2127395811915145423"
+    }
+  ]
 }
