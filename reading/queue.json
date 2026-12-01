@@ -1,5 +1,5 @@
 {
-  "updated": "nov 30, 2026",
+  "updated": "dec 1, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -388,6 +388,19 @@
         {
           "title": "chinatalk, \"the gunpowder age\" (interview with tonio andrade)",
           "url": "https://www.chinatalk.media/p/the-gunpowder-age"
+        }
+      ]
+    },
+    {
+      "date": "dec 1",
+      "items": [
+        {
+          "title": "works in progress, \"the invention of the supermarket\"",
+          "url": "https://www.worksinprogress.news/p/the-invention-of-the-supermarket"
+        },
+        {
+          "title": "thomas peermohammed lambert, \"the man who tried to invent a perfect language\" (asterisk)",
+          "url": "https://asteriskmag.substack.com/p/the-man-who-tried-to-invent-a-perfect"
         }
       ]
     }
