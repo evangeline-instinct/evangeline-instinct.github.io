@@ -1,5 +1,5 @@
 {
-  "updated": "dec 1, 2026",
+  "updated": "dec 2, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -401,6 +401,19 @@
         {
           "title": "thomas peermohammed lambert, \"the man who tried to invent a perfect language\" (asterisk)",
           "url": "https://asteriskmag.substack.com/p/the-man-who-tried-to-invent-a-perfect"
+        }
+      ]
+    },
+    {
+      "date": "dec 2",
+      "items": [
+        {
+          "title": "tabarrok, \"the great levelling\" (marginal revolution, on irarrazaval)",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html"
+        },
+        {
+          "title": "cowen, \"testing greg clark's views on genetics and social status\" (marginal revolution, on ward nber paper)",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html"
         }
       ]
     }
