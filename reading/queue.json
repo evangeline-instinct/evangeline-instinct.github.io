@@ -1,5 +1,5 @@
 {
-  "updated": "dec 2, 2026",
+  "updated": "dec 3, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -414,6 +414,19 @@
         {
           "title": "cowen, \"testing greg clark's views on genetics and social status\" (marginal revolution, on ward nber paper)",
           "url": "https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html"
+        }
+      ]
+    },
+    {
+      "date": "dec 3",
+      "items": [
+        {
+          "title": "in development, \"an agronomist in every pocket\"",
+          "url": "https://indevelopmentmag.substack.com/p/an-agronomist-in-every-pocket"
+        },
+        {
+          "title": "cowen, \"emergent ventures, 61st cohort\" (marginal revolution)",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html"
         }
       ]
     }
