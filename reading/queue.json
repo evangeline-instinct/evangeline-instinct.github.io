@@ -1,5 +1,5 @@
 {
-  "updated": "dec 3, 2026",
+  "updated": "dec 4, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -427,6 +427,15 @@
         {
           "title": "cowen, \"emergent ventures, 61st cohort\" (marginal revolution)",
           "url": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html"
+        }
+      ]
+    },
+    {
+      "date": "dec 4",
+      "items": [
+        {
+          "title": "saloni dattani, \"how the world wiped out smallpox for under two billion dollars\" (works in progress)",
+          "url": "https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox"
         }
       ]
     }
