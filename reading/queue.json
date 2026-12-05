@@ -1,5 +1,5 @@
 {
-  "updated": "dec 4, 2026",
+  "updated": "dec 5, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -436,6 +436,19 @@
         {
           "title": "saloni dattani, \"how the world wiped out smallpox for under two billion dollars\" (works in progress)",
           "url": "https://www.worksinprogress.news/p/how-the-world-wiped-out-smallpox"
+        }
+      ]
+    },
+    {
+      "date": "dec 5",
+      "items": [
+        {
+          "title": "cowen, \"microinsurance sales from kalshi?\" (marginal revolution)",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html"
+        },
+        {
+          "title": "cowen, \"charter city for st. nevis?\" (marginal revolution)",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html"
         }
       ]
     }
