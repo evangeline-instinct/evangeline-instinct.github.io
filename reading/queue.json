@@ -1,5 +1,5 @@
 {
-  "updated": "dec 5, 2026",
+  "updated": "dec 6, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -449,6 +449,19 @@
         {
           "title": "cowen, \"charter city for st. nevis?\" (marginal revolution)",
           "url": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html"
+        }
+      ]
+    },
+    {
+      "date": "dec 6",
+      "items": [
+        {
+          "title": "chinatalk, \"booktalk: the social history of the machine gun\" (schneider and gewirtz on john ellis)",
+          "url": "https://www.chinatalk.media/p/booktalk-the-social-history-of-the-machine-gun"
+        },
+        {
+          "title": "narit, parupati, pinto & sadka on judges' financial holdings and case outcomes (via marginal revolution, incentives matter #1637)",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html"
         }
       ]
     }
