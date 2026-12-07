@@ -1,5 +1,5 @@
 {
-  "updated": "dec 6, 2026",
+  "updated": "dec 7, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -462,6 +462,19 @@
         {
           "title": "narit, parupati, pinto & sadka on judges' financial holdings and case outcomes (via marginal revolution, incentives matter #1637)",
           "url": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html"
+        }
+      ]
+    },
+    {
+      "date": "dec 7",
+      "items": [
+        {
+          "title": "tabarrok, marginal revolution: the economics of trinity, who really benefits from a giant gas discovery?",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html"
+        },
+        {
+          "title": "chinatalk: decoding the taiwanese election (felix peng)",
+          "url": "https://www.chinatalk.media/p/decoding-the-taiwanese-election"
         }
       ]
     }
