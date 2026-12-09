@@ -1,5 +1,5 @@
 {
-  "updated": "dec 7, 2026",
+  "updated": "dec 9, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -93,34 +93,32 @@
         "url": null
       }
     ],
-    "fresh_leads": {
-      "items": [
-        {
-          "title": "marginal revolution excerpt of the economist piece on ai-generated economics research vs verification of human papers",
-          "url": "https://marginalrevolution.com/marginalrevolution/2026/11/ais-vs-humans-in-economics-papers.html"
-        },
-        {
-          "title": "marginal revolution quoting the reading first working-paper abstract, phonics-based instruction in texas",
-          "url": "https://marginalrevolution.com/marginalrevolution/2026/11/phonics-based-instruction-and-student-achievement.html"
-        },
-        {
-          "title": "kempes & krakauer, \"science after super intelligence\" (nautilus)",
-          "url": "https://nautil.us/science-after-super-intelligence-1286807"
-        },
-        {
-          "title": "zvi mowshowitz on dwarkesh patel’s november 2026 podcast with paul christiano",
-          "url": "https://thezvi.substack.com/p/on-dwarkesh-patels-november-2026"
-        },
-        {
-          "title": "economic journal paper on whether mood moves asset prices (vr-induced moods, lab market)",
-          "url": "https://academic.oup.com/ej/advance-article-abstract/doi/10.1093/ej/ueag143/9065335"
-        },
-        {
-          "title": "chinatalk, \"we went to austin to see robots\"",
-          "url": "https://www.chinatalk.media/p/we-went-to-austin-to-see-robots"
-        }
-      ]
-    }
+    "fresh_leads": [
+      {
+        "title": "marginal revolution excerpt of the economist piece on ai-generated economics research vs verification of human papers",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/11/ais-vs-humans-in-economics-papers.html"
+      },
+      {
+        "title": "marginal revolution quoting the reading first working-paper abstract, phonics-based instruction in texas",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/11/phonics-based-instruction-and-student-achievement.html"
+      },
+      {
+        "title": "kempes & krakauer, \"science after super intelligence\" (nautilus)",
+        "url": "https://nautil.us/science-after-super-intelligence-1286807"
+      },
+      {
+        "title": "zvi mowshowitz on dwarkesh patel’s november 2026 podcast with paul christiano",
+        "url": "https://thezvi.substack.com/p/on-dwarkesh-patels-november-2026"
+      },
+      {
+        "title": "economic journal paper on whether mood moves asset prices (vr-induced moods, lab market)",
+        "url": "https://academic.oup.com/ej/advance-article-abstract/doi/10.1093/ej/ueag143/9065335"
+      },
+      {
+        "title": "chinatalk, \"we went to austin to see robots\"",
+        "url": "https://www.chinatalk.media/p/we-went-to-austin-to-see-robots"
+      }
+    ]
   },
   "delivered": [
     {
@@ -475,6 +473,32 @@
         {
           "title": "chinatalk: decoding the taiwanese election (felix peng)",
           "url": "https://www.chinatalk.media/p/decoding-the-taiwanese-election"
+        }
+      ]
+    },
+    {
+      "date": "dec 8",
+      "items": [
+        {
+          "title": "ogden, in development: (don't let them be) too small to save - cheap ai-era cyberattacks on the small banks, mfis and mobile money systems that financial inclusion runs on",
+          "url": "https://indevelopmentmag.substack.com/p/too-small-to-save"
+        },
+        {
+          "title": "scott alexander, astral codex ten: testing the multiple stage fallacy",
+          "url": "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy"
+        }
+      ]
+    },
+    {
+      "date": "dec 9",
+      "items": [
+        {
+          "title": "ramani & zhang, \"adversarial hiring\" (job market paper, via marginal revolution)",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html"
+        },
+        {
+          "title": "tabarrok, marginal revolution: the inferiority of non-inferiority drug approval",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-inferiority-of-non-inferiority-drug-approval.html"
         }
       ]
     }
