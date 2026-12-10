@@ -1,5 +1,5 @@
 {
-  "updated": "dec 9, 2026",
+  "updated": "dec 10, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -91,6 +91,10 @@
       {
         "title": "assorted acx pieces",
         "url": null
+      },
+      {
+        "title": "iris chen, \"angels and ai\" (chinatalk essay contest grand prize)",
+        "url": "https://www.chinatalk.media/p/angels-and-ai"
       }
     ],
     "fresh_leads": [
@@ -499,6 +503,19 @@
         {
           "title": "tabarrok, marginal revolution: the inferiority of non-inferiority drug approval",
           "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-inferiority-of-non-inferiority-drug-approval.html"
+        }
+      ]
+    },
+    {
+      "date": "dec 10",
+      "items": [
+        {
+          "title": "fourie, in development: banking on the bet - betting as a substitute financial service in africa",
+          "url": "https://indevelopmentmag.substack.com/p/banking-on-the-bet"
+        },
+        {
+          "title": "garicano, works in progress: the green undoing of emmanuel macron",
+          "url": "https://www.worksinprogress.news/p/the-green-undoing-of-emmanuel-macron"
         }
       ]
     }
