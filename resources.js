@@ -11,6 +11,7 @@ var RES = [
   {t:"CS50P: Introduction to Programming with Python", l:1, by:"David Malan, Harvard", d:"The first coding course. Free certificate included.", u:"https://cs50.harvard.edu/python", c:["Computer Science"]},
   {t:"CS50x: Introduction to Computer Science", l:2, by:"David Malan, Harvard", d:"Harvard's flagship intro to CS; the step after CS50P.", u:"https://cs50.harvard.edu/x", c:["Computer Science"]},
   {t:"The Missing Semester of Your CS Education", l:3, by:"MIT CSAIL", d:"The practical tools courses skip: shell, editors, version control, debugging, profiling.", u:"https://missing.csail.mit.edu/", c:["Computer Science"]},
+  {t:"Open Source & Programs (ResourceHive)", l:2, by:"ResourceHive", d:"A curated shelf of 25 open-source programmes and platforms: GSoC, LFX Mentorship, Season of KDE, Outreachy, Summer of Bitcoin, MLH. How to make a first contribution, and where you get paid to keep going.", u:"https://resourcehive.dev/s/open-source", c:["Computer Science"]},
   // AI & ML
   {t:"Neural Networks (visual series)", l:2, by:"3Blue1Brown", d:"The picture of what a neural network is doing, via handwritten digits, before any maths.", u:"https://www.3blue1brown.com/lessons/neural-networks/", c:["AI & ML","Mathematics"]},
   {t:"The Little Book of Deep Learning", l:4, by:"François Fleuret", d:"A short, free introduction to the maths behind deep learning.", u:"https://ant.fleuret.org/francois/lbdl.html", c:["AI & ML","Mathematics","Books"]},
