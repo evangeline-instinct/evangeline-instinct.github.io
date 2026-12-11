@@ -1,5 +1,5 @@
 {
-  "updated": "dec 10, 2026",
+  "updated": "dec 11, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -95,6 +95,14 @@
       {
         "title": "iris chen, \"angels and ai\" (chinatalk essay contest grand prize)",
         "url": "https://www.chinatalk.media/p/angels-and-ai"
+      },
+      {
+        "title": "tabarrok, marginal revolution: what do we learn from the thiel fellows?",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-do-we-learn-from-the-thiel-fellows.html"
+      },
+      {
+        "title": "cowen, marginal revolution: types of ai-driven disempowerment, good and bad",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html"
       }
     ],
     "fresh_leads": [
@@ -516,6 +524,19 @@
         {
           "title": "garicano, works in progress: the green undoing of emmanuel macron",
           "url": "https://www.worksinprogress.news/p/the-green-undoing-of-emmanuel-macron"
+        }
+      ]
+    },
+    {
+      "date": "dec 11",
+      "items": [
+        {
+          "title": "goldstein & salib, asterisk: humanity should not hand off control to ais",
+          "url": "https://asteriskmag.substack.com/p/humanity-should-not-hand-off-control"
+        },
+        {
+          "title": "thomas ye, chinatalk: why are more of china's sharpest teens choosing the pla?",
+          "url": "https://www.chinatalk.media/p/why-are-more-of-chinas-sharpest-teens"
         }
       ]
     }
