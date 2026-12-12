@@ -1,5 +1,5 @@
 {
-  "updated": "dec 11, 2026",
+  "updated": "dec 12, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -95,10 +95,6 @@
       {
         "title": "iris chen, \"angels and ai\" (chinatalk essay contest grand prize)",
         "url": "https://www.chinatalk.media/p/angels-and-ai"
-      },
-      {
-        "title": "tabarrok, marginal revolution: what do we learn from the thiel fellows?",
-        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-do-we-learn-from-the-thiel-fellows.html"
       },
       {
         "title": "cowen, marginal revolution: types of ai-driven disempowerment, good and bad",
@@ -537,6 +533,19 @@
         {
           "title": "thomas ye, chinatalk: why are more of china's sharpest teens choosing the pla?",
           "url": "https://www.chinatalk.media/p/why-are-more-of-chinas-sharpest-teens"
+        }
+      ]
+    },
+    {
+      "date": "dec 12",
+      "items": [
+        {
+          "title": "tabarrok, marginal revolution: what do we learn from the thiel fellows?",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/what-do-we-learn-from-the-thiel-fellows.html"
+        },
+        {
+          "title": "simon grimm, works in progress: gigawatts for europe - why europe can't build compute and what would fix it",
+          "url": "https://www.worksinprogress.news/p/gigawatts-for-europe"
         }
       ]
     }
