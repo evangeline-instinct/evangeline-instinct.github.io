@@ -1,5 +1,5 @@
 {
-  "updated": "dec 12, 2026",
+  "updated": "dec 13, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -546,6 +546,15 @@
         {
           "title": "simon grimm, works in progress: gigawatts for europe - why europe can't build compute and what would fix it",
           "url": "https://www.worksinprogress.news/p/gigawatts-for-europe"
+        }
+      ]
+    },
+    {
+      "date": "dec 13",
+      "items": [
+        {
+          "title": "getto, chinatalk: the maginot trap of nuclear ai - fixating on the rogue machine hides the older danger of miscalculation",
+          "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai"
         }
       ]
     }
