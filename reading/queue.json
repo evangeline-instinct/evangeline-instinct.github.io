@@ -1,5 +1,5 @@
 {
-  "updated": "dec 13, 2026",
+  "updated": "dec 14, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -99,6 +99,18 @@
       {
         "title": "cowen, marginal revolution: types of ai-driven disempowerment, good and bad",
         "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html"
+      },
+      {
+        "title": "luis garicano & jesus saa-requejo, silicon continent: the anthropic tax - value capture without value creation",
+        "url": "https://www.siliconcontinent.com/p/the-anthropic-tax"
+      },
+      {
+        "title": "alice evans: how ai can revolutionize historical research",
+        "url": "https://www.ggd.world/p/how-ai-can-revolutionize-historical"
+      },
+      {
+        "title": "chinatalk (anonymous): the rare earths industry has a grifter problem",
+        "url": "https://www.chinatalk.media/p/the-rare-earths-industry-has-a-grifter"
       }
     ],
     "fresh_leads": [
@@ -555,6 +567,19 @@
         {
           "title": "getto, chinatalk: the maginot trap of nuclear ai - fixating on the rogue machine hides the older danger of miscalculation",
           "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai"
+        }
+      ]
+    },
+    {
+      "date": "dec 14",
+      "items": [
+        {
+          "title": "aqib zakaria, chinatalk: manhattan project tech for rare earths - can chromatography leapfrog china?",
+          "url": "https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths"
+        },
+        {
+          "title": "fraser nelson: the strange recovery in teenage mental health (via marginal revolution)",
+          "url": "https://frasernelson.substack.com/p/the-strange-recovery-in-teenage-mental"
         }
       ]
     }
