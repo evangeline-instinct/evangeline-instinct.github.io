@@ -1,5 +1,5 @@
 {
-  "updated": "dec 14, 2026",
+  "updated": "dec 15, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -111,6 +111,10 @@
       {
         "title": "chinatalk (anonymous): the rare earths industry has a grifter problem",
         "url": "https://www.chinatalk.media/p/the-rare-earths-industry-has-a-grifter"
+      },
+      {
+        "title": "alex tabarrok, marginal revolution: my 2027 ai prediction - old drugs, new breakthrough treatments",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html"
       }
     ],
     "fresh_leads": [
@@ -580,6 +584,19 @@
         {
           "title": "fraser nelson: the strange recovery in teenage mental health (via marginal revolution)",
           "url": "https://frasernelson.substack.com/p/the-strange-recovery-in-teenage-mental"
+        }
+      ]
+    },
+    {
+      "date": "dec 15",
+      "items": [
+        {
+          "title": "kelsey osgood, asterisk: how sweden cured resignation syndrome - a diagnosis that spread and then vanished",
+          "url": "https://asteriskmag.substack.com/p/how-sweden-cured-resignation-syndrome"
+        },
+        {
+          "title": "shijie wang, chinatalk: china's new age conspiracy theories and ai - the video was made by ai but the story is true",
+          "url": "https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories"
         }
       ]
     }
