@@ -1,5 +1,5 @@
 {
-  "updated": "dec 15, 2026",
+  "updated": "dec 16, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -115,6 +115,18 @@
       {
         "title": "alex tabarrok, marginal revolution: my 2027 ai prediction - old drugs, new breakthrough treatments",
         "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html"
+      },
+      {
+        "title": "chinatalk: wartalk with colin kahl on ai - intelligence, judgment, and deskilling the situation room",
+        "url": "https://www.chinatalk.media/p/wartalk-with-colin-kahl-on-ai"
+      },
+      {
+        "title": "bell, chetty, jaravel, petkova & van reenen: who becomes an inventor in america? (qje 2019, nber w24062)",
+        "url": "https://www.nber.org/papers/w24062"
+      },
+      {
+        "title": "david a. vise & mark malseed: google on the brink (book)",
+        "url": "https://bookshop.org/p/books/google-on-the-brink-turmoil-and-triumph-on-the-road-to-superintelligence-mark-malseed/8fed46213db02005"
       }
     ],
     "fresh_leads": [
@@ -597,6 +609,19 @@
         {
           "title": "shijie wang, chinatalk: china's new age conspiracy theories and ai - the video was made by ai but the story is true",
           "url": "https://www.chinatalk.media/p/chinas-new-age-conspiracy-theories"
+        }
+      ]
+    },
+    {
+      "date": "dec 16",
+      "items": [
+        {
+          "title": "autor, markussen, nybom, restrepo, roed & salomons: in heels and backwards - the economic cost of women doing more for less (nber w36123, free full text via mit)",
+          "url": "https://economics.mit.edu/sites/default/files/2026-12/2026-InHeels-and-Backwards-Full-Version-20261207-compatible.pdf"
+        },
+        {
+          "title": "samuel hughes, works in progress: will we ever love modern architecture? - the cycles of taste theory is mostly wrong",
+          "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture"
         }
       ]
     }
