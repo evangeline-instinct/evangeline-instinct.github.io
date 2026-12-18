@@ -1,5 +1,5 @@
 {
-  "updated": "dec 16, 2026",
+  "updated": "dec 18, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -127,6 +127,22 @@
       {
         "title": "david a. vise & mark malseed: google on the brink (book)",
         "url": "https://bookshop.org/p/books/google-on-the-brink-turmoil-and-triumph-on-the-road-to-superintelligence-mark-malseed/8fed46213db02005"
+      },
+      {
+        "title": "alex tabarrok, marginal revolution: the prediction market paradox",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html"
+      },
+      {
+        "title": "grant dalton & julien richard, in development: paying for empty chairs",
+        "url": "https://indevelopmentmag.substack.com/p/paying-for-empty-chairs"
+      },
+      {
+        "title": "jordan schneider, chinatalk: the larp gap",
+        "url": "https://www.chinatalk.media/p/the-larp-gap"
+      },
+      {
+        "title": "codreanu, imas & mateos-garcia et al (google deepmind): ai in science - early insights",
+        "url": "https://ai.google/static/documents/AIinScience2.0.pdf"
       }
     ],
     "fresh_leads": [
@@ -622,6 +638,32 @@
         {
           "title": "samuel hughes, works in progress: will we ever love modern architecture? - the cycles of taste theory is mostly wrong",
           "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture"
+        }
+      ]
+    },
+    {
+      "date": "dec 17",
+      "items": [
+        {
+          "title": "walter isaacson with tyler cowen: fading elites, dark geniuses, and the limits of ai (conversations with tyler ep. 299)",
+          "url": "https://conversationswithtyler.com/episodes/walter-isaacson/"
+        },
+        {
+          "title": "tim hwang, asterisk: can christianity help with ai alignment?",
+          "url": "https://asteriskmag.substack.com/p/can-christianity-help-with-ai-alignment"
+        }
+      ]
+    },
+    {
+      "date": "dec 18",
+      "items": [
+        {
+          "title": "chetty, dossi, smith, van reenen, zidar & zwick: creating new businesses in america - the determinants of and returns to entrepreneurship",
+          "url": "https://owenzidar.com/files/papers/cdsvzz-creating-new-businesses-compressed.pdf"
+        },
+        {
+          "title": "charles c. mann, works in progress: why won't california burn?",
+          "url": "https://www.worksinprogress.news/p/why-wont-california-burn"
         }
       ]
     }
