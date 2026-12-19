@@ -1,5 +1,5 @@
 {
-  "updated": "dec 18, 2026",
+  "updated": "dec 19, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -143,6 +143,30 @@
       {
         "title": "codreanu, imas & mateos-garcia et al (google deepmind): ai in science - early insights",
         "url": "https://ai.google/static/documents/AIinScience2.0.pdf"
+      },
+      {
+        "title": "zvi mowshowitz: state attorneys general sue to halt ai r&d",
+        "url": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt"
+      },
+      {
+        "title": "schwarcz & wolff, fordham law review: the limits of regulating ai safety through liability and insurance",
+        "url": "https://scholarship.law.umn.edu/cgi/viewcontent.cgi?article=2247&context=faculty_articles"
+      },
+      {
+        "title": "scott alexander: acx survey results 2026",
+        "url": "https://www.astralcodexten.com/p/acx-survey-results-2026"
+      },
+      {
+        "title": "understanding ai: the rapid pace of ai progress is a little bit illusory (metr long-task benchmark)",
+        "url": "https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is"
+      },
+      {
+        "title": "ang, bailey & dettling: how the great recession shaped us fertility rates (nber w36133)",
+        "url": "https://www.nber.org/papers/w36133"
+      },
+      {
+        "title": "burn-murdoch via cowen: john burn-murdoch on improvements in teen mental health",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html"
       }
     ],
     "fresh_leads": [
@@ -664,6 +688,19 @@
         {
           "title": "charles c. mann, works in progress: why won't california burn?",
           "url": "https://www.worksinprogress.news/p/why-wont-california-burn"
+        }
+      ]
+    },
+    {
+      "date": "dec 19",
+      "items": [
+        {
+          "title": "zvi mowshowitz: trying to avoid rsi and misalignment - what human oversight of ai research is supposed to mean",
+          "url": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment"
+        },
+        {
+          "title": "grant dalton & julien richard, in development: paying for empty chairs - per diems and state capacity",
+          "url": "https://indevelopmentmag.substack.com/p/paying-for-empty-chairs"
         }
       ]
     }
