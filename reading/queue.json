@@ -1,5 +1,5 @@
 {
-  "updated": "dec 19, 2026",
+  "updated": "dec 20, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -129,10 +129,6 @@
         "url": "https://bookshop.org/p/books/google-on-the-brink-turmoil-and-triumph-on-the-road-to-superintelligence-mark-malseed/8fed46213db02005"
       },
       {
-        "title": "alex tabarrok, marginal revolution: the prediction market paradox",
-        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html"
-      },
-      {
         "title": "grant dalton & julien richard, in development: paying for empty chairs",
         "url": "https://indevelopmentmag.substack.com/p/paying-for-empty-chairs"
       },
@@ -167,6 +163,14 @@
       {
         "title": "burn-murdoch via cowen: john burn-murdoch on improvements in teen mental health",
         "url": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html"
+      },
+      {
+        "title": "campos, chyn, lee & singleton: the effects of teacher-facing generative ai - national k-12 evidence (nber w36146)",
+        "url": "https://bfi.uchicago.edu/wp-content/uploads/2026/12/BFI_WP_2026-159-1.pdf"
+      },
+      {
+        "title": "laurent gauthier: debt information and legal institutions in ancient Greece (european journal of law and economics)",
+        "url": "https://doi.org/10.1007/s10657-026-09890-2"
       }
     ],
     "fresh_leads": [
@@ -701,6 +705,19 @@
         {
           "title": "grant dalton & julien richard, in development: paying for empty chairs - per diems and state capacity",
           "url": "https://indevelopmentmag.substack.com/p/paying-for-empty-chairs"
+        }
+      ]
+    },
+    {
+      "date": "dec 20",
+      "items": [
+        {
+          "title": "zvi mowshowitz: lack of observed active damage from ai misalignment is not evidence of lower future risk",
+          "url": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from"
+        },
+        {
+          "title": "alex tabarrok, marginal revolution: the prediction market paradox",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html"
         }
       ]
     }
