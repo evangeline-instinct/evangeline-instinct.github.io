@@ -1,5 +1,5 @@
 {
-  "updated": "dec 20, 2026",
+  "updated": "dec 21, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -133,10 +133,6 @@
         "url": "https://indevelopmentmag.substack.com/p/paying-for-empty-chairs"
       },
       {
-        "title": "jordan schneider, chinatalk: the larp gap",
-        "url": "https://www.chinatalk.media/p/the-larp-gap"
-      },
-      {
         "title": "codreanu, imas & mateos-garcia et al (google deepmind): ai in science - early insights",
         "url": "https://ai.google/static/documents/AIinScience2.0.pdf"
       },
@@ -163,10 +159,6 @@
       {
         "title": "burn-murdoch via cowen: john burn-murdoch on improvements in teen mental health",
         "url": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html"
-      },
-      {
-        "title": "campos, chyn, lee & singleton: the effects of teacher-facing generative ai - national k-12 evidence (nber w36146)",
-        "url": "https://bfi.uchicago.edu/wp-content/uploads/2026/12/BFI_WP_2026-159-1.pdf"
       },
       {
         "title": "laurent gauthier: debt information and legal institutions in ancient Greece (european journal of law and economics)",
@@ -718,6 +710,19 @@
         {
           "title": "alex tabarrok, marginal revolution: the prediction market paradox",
           "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html"
+        }
+      ]
+    },
+    {
+      "date": "dec 21",
+      "items": [
+        {
+          "title": "campos, chyn, lee & singleton: the effects of teacher-facing generative ai - national k-12 evidence (nber w36146)",
+          "url": "https://bfi.uchicago.edu/wp-content/uploads/2026/12/BFI_WP_2026-159-1.pdf"
+        },
+        {
+          "title": "jordan schneider, chinatalk: the larp gap - chinese leaders learn to knife-fight, ours write memos",
+          "url": "https://www.chinatalk.media/p/the-larp-gap"
         }
       ]
     }
