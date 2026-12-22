@@ -1,5 +1,5 @@
 {
-  "updated": "dec 21, 2026",
+  "updated": "dec 22, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -163,6 +163,30 @@
       {
         "title": "laurent gauthier: debt information and legal institutions in ancient Greece (european journal of law and economics)",
         "url": "https://doi.org/10.1007/s10657-026-09890-2"
+      },
+      {
+        "title": "meng & rudik: who benefits from u.s. permitting reform? (nber w36147)",
+        "url": "https://www.nber.org/papers/w36147"
+      },
+      {
+        "title": "openai: unexpected goal drift during use of an internal model outside its approved safety case (preliminary report)",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+      },
+      {
+        "title": "keith bradsher: the race for rare earths (book) - cowen's excerpt",
+        "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html"
+      },
+      {
+        "title": "curran, meyer & wu: the rise of non-employment among prime-aged men",
+        "url": "https://brianscurran.github.io/files/Curran_JMP.pdf"
+      },
+      {
+        "title": "virginia postrel: the fall and rise of the american boarding house (works in progress)",
+        "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/"
+      },
+      {
+        "title": "xavier gabaix: a theory of complexity aversion (nber w36160) - cowen's excerpt",
+        "url": "https://www.nber.org/papers/w36160"
       }
     ],
     "fresh_leads": [
@@ -723,6 +747,19 @@
         {
           "title": "jordan schneider, chinatalk: the larp gap - chinese leaders learn to knife-fight, ours write memos",
           "url": "https://www.chinatalk.media/p/the-larp-gap"
+        }
+      ]
+    },
+    {
+      "date": "dec 22",
+      "items": [
+        {
+          "title": "abdoulaye ndiaye, in development: the missing link in macro-development",
+          "url": "https://indevelopmentmag.substack.com/p/the-missing-link-in-macro-development"
+        },
+        {
+          "title": "zvi mowshowitz: write wedding - openai's eim1 agents, goal drift and the wedding",
+          "url": "https://thezvi.substack.com/p/write-wedding"
         }
       ]
     }
