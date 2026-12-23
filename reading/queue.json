@@ -1,5 +1,5 @@
 {
-  "updated": "dec 22, 2026",
+  "updated": "dec 23, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -181,12 +181,32 @@
         "url": "https://brianscurran.github.io/files/Curran_JMP.pdf"
       },
       {
-        "title": "virginia postrel: the fall and rise of the american boarding house (works in progress)",
-        "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/"
-      },
-      {
         "title": "xavier gabaix: a theory of complexity aversion (nber w36160) - cowen's excerpt",
         "url": "https://www.nber.org/papers/w36160"
+      },
+      {
+        "title": "zvi mowshowitz: claude opus 5.6 and sonnet 5.6 - the system card",
+        "url": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the"
+      },
+      {
+        "title": "metr: independent assessment of plausible worst-case misalignment in anthropic models",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+      },
+      {
+        "title": "metr: independent assessment of anthropic's agent control and monitoring systems",
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+      },
+      {
+        "title": "matt clifford: can you run a regression on dinner?",
+        "url": "https://mattclifford.substack.com/p/can-you-run-a-regression-on-dinner"
+      },
+      {
+        "title": "samuel hughes, works in progress: why does england have green belts?",
+        "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/"
+      },
+      {
+        "title": "redwood research: chain-of-thought controllability evaluations are underelicited",
+        "url": "https://arxiv.org/abs/2612.35873"
       }
     ],
     "fresh_leads": [
@@ -760,6 +780,19 @@
         {
           "title": "zvi mowshowitz: write wedding - openai's eim1 agents, goal drift and the wedding",
           "url": "https://thezvi.substack.com/p/write-wedding"
+        }
+      ]
+    },
+    {
+      "date": "dec 23",
+      "items": [
+        {
+          "title": "virginia postrel, works in progress: the fall and rise of the american boarding house",
+          "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/"
+        },
+        {
+          "title": "buck shlegeris, redwood research: my personal takes on metr's alignment assessment of anthropic models",
+          "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
         }
       ]
     }
