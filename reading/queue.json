@@ -1,5 +1,5 @@
 {
-  "updated": "dec 23, 2026",
+  "updated": "dec 24, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -207,6 +207,14 @@
       {
         "title": "redwood research: chain-of-thought controllability evaluations are underelicited",
         "url": "https://arxiv.org/abs/2612.35873"
+      },
+      {
+        "title": "openai: a sonnet for another machine - report of surprising agent behavior in eim-1",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+      },
+      {
+        "title": "tavassoli & noghanibehambari: economic development and the production of eminent individuals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823525/"
       }
     ],
     "fresh_leads": [
@@ -793,6 +801,19 @@
         {
           "title": "buck shlegeris, redwood research: my personal takes on metr's alignment assessment of anthropic models",
           "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
+        }
+      ]
+    },
+    {
+      "date": "dec 24",
+      "items": [
+        {
+          "title": "rubens, setzler & yeh: conduct in u.s. labor markets (nber w36153)",
+          "url": "https://www.bradleysetzler.com/files/Rubens-Setzler-Yeh.pdf"
+        },
+        {
+          "title": "scott alexander, astral codex ten: the hard problem of consciousness doesn't correlate with anything",
+          "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
         }
       ]
     }
