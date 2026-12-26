@@ -1,5 +1,5 @@
 {
-  "updated": "dec 24, 2026",
+  "updated": "dec 25, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -201,10 +201,6 @@
         "url": "https://mattclifford.substack.com/p/can-you-run-a-regression-on-dinner"
       },
       {
-        "title": "samuel hughes, works in progress: why does england have green belts?",
-        "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/"
-      },
-      {
         "title": "redwood research: chain-of-thought controllability evaluations are underelicited",
         "url": "https://arxiv.org/abs/2612.35873"
       },
@@ -213,8 +209,8 @@
         "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
       },
       {
-        "title": "tavassoli & noghanibehambari: economic development and the production of eminent individuals",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823525/"
+        "title": "conversations with tyler: 2026 retrospective (ep. 300) - cowen with jeff holmes",
+        "url": "https://conversationswithtyler.com/episodes/conversations-with-tyler-2026-retrospective/"
       }
     ],
     "fresh_leads": [
@@ -814,6 +810,19 @@
         {
           "title": "scott alexander, astral codex ten: the hard problem of consciousness doesn't correlate with anything",
           "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
+        }
+      ]
+    },
+    {
+      "date": "dec 25",
+      "items": [
+        {
+          "title": "tavassoli & noghanibehambari: economic development and the production of eminent individuals",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823525/"
+        },
+        {
+          "title": "samuel hughes, works in progress: why does england have green belts?",
+          "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/"
         }
       ]
     }
