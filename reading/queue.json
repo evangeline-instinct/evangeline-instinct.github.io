@@ -1,5 +1,5 @@
 {
-  "updated": "dec 25, 2026",
+  "updated": "dec 26, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -211,6 +211,10 @@
       {
         "title": "conversations with tyler: 2026 retrospective (ep. 300) - cowen with jeff holmes",
         "url": "https://conversationswithtyler.com/episodes/conversations-with-tyler-2026-retrospective/"
+      },
+      {
+        "title": "bidner & francois: why are we conscious? a social scientific explanation (qje)",
+        "url": "https://academic.oup.com/qje/advance-article/doi/10.1093/qje/qjag066/9280483"
       }
     ],
     "fresh_leads": [
@@ -823,6 +827,19 @@
         {
           "title": "samuel hughes, works in progress: why does england have green belts?",
           "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/"
+        }
+      ]
+    },
+    {
+      "date": "dec 26",
+      "items": [
+        {
+          "title": "chinatalk: tibet - jordan schneider with robbie barnett",
+          "url": "https://www.chinatalk.media/p/tibet"
+        },
+        {
+          "title": "luis garicano, silicon continent: how to be human - o'gieblyn, douthat and the attention argument",
+          "url": "https://www.siliconcontinent.com/p/how-to-be-human"
         }
       ]
     }
