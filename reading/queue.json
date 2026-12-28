@@ -1,5 +1,5 @@
 {
-  "updated": "dec 26, 2026",
+  "updated": "dec 27, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -207,10 +207,6 @@
       {
         "title": "openai: a sonnet for another machine - report of surprising agent behavior in eim-1",
         "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
-      },
-      {
-        "title": "conversations with tyler: 2026 retrospective (ep. 300) - cowen with jeff holmes",
-        "url": "https://conversationswithtyler.com/episodes/conversations-with-tyler-2026-retrospective/"
       },
       {
         "title": "bidner & francois: why are we conscious? a social scientific explanation (qje)",
@@ -840,6 +836,19 @@
         {
           "title": "luis garicano, silicon continent: how to be human - o'gieblyn, douthat and the attention argument",
           "url": "https://www.siliconcontinent.com/p/how-to-be-human"
+        }
+      ]
+    },
+    {
+      "date": "dec 27",
+      "items": [
+        {
+          "title": "saloni dattani: medical breakthroughs in 2026 (scientific discovery / works in progress)",
+          "url": "https://www.worksinprogress.news/cp/231116495"
+        },
+        {
+          "title": "conversations with tyler: 2026 retrospective (ep. 300) - cowen with jeff holmes",
+          "url": "https://conversationswithtyler.com/episodes/conversations-with-tyler-2026-retrospective/"
         }
       ]
     }
