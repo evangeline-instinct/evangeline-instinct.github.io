@@ -1,5 +1,5 @@
 {
-  "updated": "dec 27, 2026",
+  "updated": "dec 28, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -177,10 +177,6 @@
         "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html"
       },
       {
-        "title": "curran, meyer & wu: the rise of non-employment among prime-aged men",
-        "url": "https://brianscurran.github.io/files/Curran_JMP.pdf"
-      },
-      {
         "title": "xavier gabaix: a theory of complexity aversion (nber w36160) - cowen's excerpt",
         "url": "https://www.nber.org/papers/w36160"
       },
@@ -211,6 +207,10 @@
       {
         "title": "bidner & francois: why are we conscious? a social scientific explanation (qje)",
         "url": "https://academic.oup.com/qje/advance-article/doi/10.1093/qje/qjag066/9280483"
+      },
+      {
+        "title": "alvarez, buera & trachter: where the young learn - ai and the pipeline of experts (nber w36166)",
+        "url": "https://www.nber.org/papers/w36166"
       }
     ],
     "fresh_leads": [
@@ -849,6 +849,19 @@
         {
           "title": "conversations with tyler: 2026 retrospective (ep. 300) - cowen with jeff holmes",
           "url": "https://conversationswithtyler.com/episodes/conversations-with-tyler-2026-retrospective/"
+        }
+      ]
+    },
+    {
+      "date": "dec 28",
+      "items": [
+        {
+          "title": "alex tabarrok, marginal revolution: why ai permitting isn't speeding up construction (yet)",
+          "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html"
+        },
+        {
+          "title": "curran, meyer & wu: the rise of non-employment among prime-aged men",
+          "url": "https://brianscurran.github.io/files/Curran_JMP.pdf"
         }
       ]
     }
