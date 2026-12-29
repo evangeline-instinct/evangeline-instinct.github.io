@@ -1,5 +1,5 @@
 {
-  "updated": "dec 28, 2026",
+  "updated": "dec 29, 2026",
   "queue": [
     {
       "title": "ai engineering from scratch",
@@ -169,10 +169,6 @@
         "url": "https://www.nber.org/papers/w36147"
       },
       {
-        "title": "openai: unexpected goal drift during use of an internal model outside its approved safety case (preliminary report)",
-        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
-      },
-      {
         "title": "keith bradsher: the race for rare earths (book) - cowen's excerpt",
         "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html"
       },
@@ -201,16 +197,16 @@
         "url": "https://arxiv.org/abs/2612.35873"
       },
       {
-        "title": "openai: a sonnet for another machine - report of surprising agent behavior in eim-1",
-        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
-      },
-      {
         "title": "bidner & francois: why are we conscious? a social scientific explanation (qje)",
         "url": "https://academic.oup.com/qje/advance-article/doi/10.1093/qje/qjag066/9280483"
       },
       {
         "title": "alvarez, buera & trachter: where the young learn - ai and the pipeline of experts (nber w36166)",
         "url": "https://www.nber.org/papers/w36166"
+      },
+      {
+        "title": "chris gillett, works in progress: why american data centers can't plug in",
+        "url": "https://worksinprogress.co/issue/why-american-data-centers-cant-plug-in/"
       }
     ],
     "fresh_leads": [
@@ -862,6 +858,19 @@
         {
           "title": "curran, meyer & wu: the rise of non-employment among prime-aged men",
           "url": "https://brianscurran.github.io/files/Curran_JMP.pdf"
+        }
+      ]
+    },
+    {
+      "date": "dec 29",
+      "items": [
+        {
+          "title": "chinatalk: tibet, 1976-today - robbie barnett part two",
+          "url": "https://www.chinatalk.media/p/tibet-1976-present"
+        },
+        {
+          "title": "openai: a sonnet for another machine - report of surprising agent behavior in eim-1",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
         }
       ]
     }
